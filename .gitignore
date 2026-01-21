@@ -1,0 +1,4 @@
+*.zip
+*.shp
+output/
+__pycache__/
